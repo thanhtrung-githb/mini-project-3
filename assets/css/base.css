@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+	--color-one: #8261EE;
+	--color-two: #F75599;
+	--color-text: #1e1e1e;
+	--color-desc: #777777;
+	--font: 'Raleway', sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: var(--font);
+	color: var(--color-text);
+	line-height: 1.6;
+	margin: 0;
+}
+
+a {
+	text-decoration: none !important;
+	color: var(--color-text);
+}
+
+::selection {
+	background: #ff4fa1; /* màu nền khi bôi */
+	color: white; /* màu chữ khi bôi */
+}
+
+html {
+	scroll-behavior: smooth;
+}
